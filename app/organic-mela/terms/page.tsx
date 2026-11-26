@@ -20,7 +20,7 @@ const sections = [
   ["8. License & Intellectual Property", "All content, software, logos, trademarks, and data on the Platform are owned by agriDNA Ventures (OPC) Pvt Ltd. Users are granted a limited, revocable license for personal and non-commercial use only."],
   ["9. Limitation of Liability", "Our liability is limited to direct damages only, up to the value of the disputed transaction. We are not responsible for indirect, consequential, or punitive damages."],
   ["10. Governing Law & Dispute Resolution", "All disputes will be resolved under the exclusive jurisdiction of courts of Andhra Pradesh, India, and in accordance with Indian law. Arbitration may be invoked if mutually agreed under the Arbitration & Conciliation Act, 1996."],
-  ["11. Changes to Terms", "Platform reserves the right to modify Terms at any time, which will be notified on the Platform. Contact: contact@organicmela.org."],
+  ["11. Changes to Terms", "Platform reserves the right to modify Terms at any time, which will be notified on the Platform. Contact: contact@organicmela.org or contact@agriminds.org."],
 ] as const;
 
 export default function TermsPage() {
