@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Leaf, Menu, X } from "lucide-react";
 import { NAV_LINKS, SITE } from "@/shared/data/agriminds";
 import { WHATSAPP_GROUP_URL } from "@/shared/data/links";
 import { cx } from "@/shared/lib/utils";
@@ -100,6 +100,21 @@ export default function Navbar() {
           />
         </Link>
 
+        <Link
+          href="/organic-emla"
+          onClick={() => setOpen(false)}
+          className={cx(
+            "ml-3 hidden shrink-0 items-center gap-2 rounded-full border-2 px-4 py-2 text-sm font-bold shadow-sm transition hover:-translate-y-0.5 sm:inline-flex",
+            solid
+              ? "border-accent bg-accent text-accent-foreground hover:bg-accent-hover"
+              : "border-deep-foreground/70 bg-deep-foreground text-deep",
+          )}
+          aria-label="Explore Organic Mela"
+        >
+          <Leaf className="h-4 w-4" aria-hidden="true" />
+          Organic Mela
+        </Link>
+
         <div className="hidden items-center gap-3 md:flex">
           {navGroups.map((group) => (
             <div key={group.label} className="relative">
@@ -172,6 +187,14 @@ export default function Navbar() {
         )}
       >
         <div className="flex flex-col gap-1 px-5 py-3">
+          <Link
+            href="/organic-emla"
+            onClick={() => setOpen(false)}
+            className="mb-2 flex items-center justify-center gap-2 rounded-full bg-accent px-4 py-3 text-sm font-bold text-accent-foreground"
+          >
+            <Leaf className="h-4 w-4" aria-hidden="true" />
+            Explore Organic Mela
+          </Link>
           {navGroups.map((group) => (
             <div key={group.label} className="pt-2 first:pt-0">
               <p className="px-3 pb-1 pt-2 text-[10px] font-bold uppercase tracking-[0.18em] text-foreground-muted">{group.label}</p>
